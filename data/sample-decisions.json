@@ -1,0 +1,110 @@
+[
+  {
+    "id": "job-offer",
+    "title": "Job offer: Abuja vs Lagos",
+    "question": "Should I take the job in Abuja or stay in Lagos?",
+    "criteria": [
+      {
+        "id": "salary",
+        "label": "Salary",
+        "weight": 5
+      },
+      {
+        "id": "family",
+        "label": "Family nearby",
+        "weight": 4
+      },
+      {
+        "id": "growth",
+        "label": "Career growth",
+        "weight": 3
+      },
+      {
+        "id": "cost",
+        "label": "Cost of living",
+        "weight": 2
+      }
+    ],
+    "options": [
+      {
+        "id": "abuja",
+        "name": "Move to Abuja",
+        "scores": {
+          "salary": 8,
+          "family": 4,
+          "growth": 8,
+          "cost": 5
+        }
+      },
+      {
+        "id": "lagos",
+        "name": "Stay in Lagos",
+        "scores": {
+          "salary": 6,
+          "family": 9,
+          "growth": 6,
+          "cost": 6
+        }
+      }
+    ]
+  },
+  {
+    "id": "laptop",
+    "title": "Laptop: Model A vs B vs C",
+    "question": "Which laptop should I buy for work?",
+    "criteria": [
+      {
+        "id": "performance",
+        "label": "Performance",
+        "weight": 5
+      },
+      {
+        "id": "battery",
+        "label": "Battery life",
+        "weight": 4
+      },
+      {
+        "id": "price",
+        "label": "Value for money",
+        "weight": 3
+      },
+      {
+        "id": "build",
+        "label": "Build quality",
+        "weight": 2
+      }
+    ],
+    "options": [
+      {
+        "id": "model-a",
+        "name": "Model A",
+        "scores": {
+          "performance": 6,
+          "battery": 6,
+          "price": 7,
+          "build": 6
+        }
+      },
+      {
+        "id": "model-b",
+        "name": "Model B",
+        "scores": {
+          "performance": 7,
+          "battery": 5,
+          "price": 5,
+          "build": 7
+        }
+      },
+      {
+        "id": "model-c",
+        "name": "Model C",
+        "scores": {
+          "performance": 9,
+          "battery": null,
+          "price": 8,
+          "build": 8
+        }
+      }
+    ]
+  }
+]
