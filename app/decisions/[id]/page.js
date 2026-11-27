@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import decisions from '@/data/sample-decisions.json'
 import { getResults } from '@/lib/scoring'
+import FlipPanel from './FlipPanel'
 
 export function generateStaticParams() {
   return decisions.map((d) => ({ id: d.id }))
@@ -66,6 +67,7 @@ export default function DecisionPage({ params }) {
         </table>
       </div>
       <p className="footnote">Each criterion is rated from 1 to 10. Options are ranked by weighted score.</p>
+      <FlipPanel decisionId={decision.id} names={Object.fromEntries(decision.options.map((o) => [o.id, o.name]))} />
     </>
   )
 }

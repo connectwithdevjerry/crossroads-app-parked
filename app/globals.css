@@ -195,3 +195,38 @@ tr.is-winner td:first-child { font-weight: 700; color: var(--route); }
   font-size: 14px;
   margin-top: 16px;
 }
+
+/* what would flip this */
+.flip {
+  margin-top: 56px;
+  border-top: 1px solid var(--line);
+  padding-top: 24px;
+}
+
+.flip h2 {
+  font-size: 24px;
+  letter-spacing: -0.01em;
+  margin: 0 0 16px;
+}
+
+.flip-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.flip-list li {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+  max-width: 68ch;
+}
+
+.flip-list strong { display: block; }
+
+.flip-list span, .flip-loading { color: var(--muted); }
+
+.flip-error { color: #c0392b; }
+
+@media (prefers-color-scheme: dark) {
+  .flip-error { color: #ff8a7a; }
+}
