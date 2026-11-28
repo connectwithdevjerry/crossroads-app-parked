@@ -1,8 +1,7 @@
 import decisions from "@/data/sample-decisions.json";
-import { whatWouldFlip, flipStrategy } from "@/lib/flip";
+import { whatWouldFlip } from "@/lib/flip";
 export const dynamic = "force-dynamic";
 // Render calls this before sending traffic to a new deploy.
-// It runs one real flip calculation, so a broken strategy fails the check.
 export async function GET() {
   try {
     const t0 = performance.now();
@@ -10,7 +9,7 @@ export async function GET() {
     if (!result?.flips?.length) throw new Error("empty result");
     return Response.json({
       ok: true,
-      strategy: flipStrategy,
+      strategy: "original",
       ms: Math.round(performance.now() - t0),
     });
   } catch (e) {
